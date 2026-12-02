@@ -1,4 +1,13 @@
-## Hi there 👋
+### Hi, I'm Justin Kamau Murai 👋
+
+First-year **BSc Electrical & Electronic Engineering (EEE)** student at **Murang'a University of Technology (MUT)**, Kenya.
+
+- **Technical Focus:** Circuit Theory, Engineering Drawing, Calculus, Classical Physics, and Embedded Systems.
+- **Tools & Languages:** Python, C++, MATLAB, AutoCAD, FreeCAD, and KiCad.
+- **Featured Repositories:**
+  - `eee-python-tools` — Python solvers for DC voltage dividers, power dissipation, and AC RMS waveform analysis.
+  - `cad-engineering-workflows` — Step-by-step 3D parametric CAD modeling workflows in FreeCAD.
+  
 
 <!--
 **lilmurai/lilmurai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
